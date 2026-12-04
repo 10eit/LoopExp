@@ -1,0 +1,61 @@
+{
+  "manifest": "data/imagenet100/manifest.json",
+  "output": "runs/fewshot50_bs512",
+  "architectures": [
+    "untied4",
+    "tied4"
+  ],
+  "conditions": [
+    "clean",
+    "fixed"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "samples_per_class": [
+    50
+  ],
+  "image_size": 128,
+  "resize_size": 160,
+  "patch_size": 16,
+  "dim": 192,
+  "heads": 3,
+  "mlp_ratio": 4,
+  "epochs": 100,
+  "batch_size": 512,
+  "lr": 0.0003,
+  "weight_decay": 0.05,
+  "warmup_epochs": 10,
+  "sigma_train": 0.1,
+  "sigmas": [
+    0,
+    0.03,
+    0.06,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "fresh_draws": 3,
+  "dynamics_sigma": 0.1,
+  "depths": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+  ],
+  "workers": 4,
+  "device": "cuda",
+  "corruption_root": "data/imagenet-c",
+  "corruptions": [
+    "gaussian_noise",
+    "shot_noise",
+    "impulse_noise",
+    "defocus_blur",
+    "jpeg_compression"
+  ]
+}

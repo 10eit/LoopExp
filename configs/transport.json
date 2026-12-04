@@ -1,0 +1,10 @@
+{
+  "diagnostic_root": "runs/diagnostics_v1",
+  "output": "runs/transport_v1",
+  "conditions": ["clean", "fixed"],
+  "seeds": [0, 1, 2],
+  "depths": [4, 6, 8, 12],
+  "reference_depth": 4,
+  "affine_relative_ridge": [0, 0.000001, 0.0001, 0.01, 1],
+  "lstsq_rcond": 0.000001
+}

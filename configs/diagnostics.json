@@ -1,0 +1,19 @@
+{
+  "checkpoint_root": "runs/pilot_bs512",
+  "output": "runs/diagnostics_v1",
+  "conditions": ["clean", "fixed"],
+  "architectures": ["untied1", "untied4", "tied4"],
+  "seeds": [0, 1, 2],
+  "n_per_class": 200,
+  "batch_size": 256,
+  "workers": 4,
+  "device": "cuda",
+  "depths": [0, 1, 2, 3, 4, 6, 8, 12],
+  "sigmas": [0.03, 0.06, 0.10, 0.15, 0.20],
+  "noise_draws": 3,
+  "noise_stream": 2000,
+  "probe_l2": [0.0001, 0.001, 0.01],
+  "probe_max_iter": 150,
+  "probe_tolerance_grad": 0.000001,
+  "feature_standardization_epsilon": 0.000001
+}
